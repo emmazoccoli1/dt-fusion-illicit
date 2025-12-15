@@ -254,7 +254,7 @@ class PB(Reactor):
         print("theta_in (deg) =", np.degrees(theta_in))
         print("a1 (cm) =", a1, " b1 (cm) =", b1)
         
-        d_out = d1 + 420.0 
+        d_out = d1 + 465.0 
         h2 = 82.0
 
         theta_out = wedge_angle_from_volume(V_out, d_out, h2)
